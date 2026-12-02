@@ -1,5 +1,7 @@
 # aks-secure-platform-lab
 
+**Read online:** [adam-bouafia.github.io/aks-platform-lab](https://adam-bouafia.github.io/aks-platform-lab/)
+
 A small, fake banking API (`ledger-api`) run on **Azure Kubernetes Service**,
 built securely from the image up: a hardened container, the whole Azure
 foundation in Terraform, a locked-down deployment with no passwords anywhere,
